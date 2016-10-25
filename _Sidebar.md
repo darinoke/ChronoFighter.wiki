@@ -3,7 +3,7 @@
 
 **Main Pages**
 
-*[Characters](https://github.com/darinoke/ChronoFighter/wiki)
-*[Engine](https://github.com/darinoke/ChronoFighter/wiki)
-*[Animations](https://github.com/darinoke/ChronoFighter/wiki)
-*[Hitbox](https://github.com/darinoke/ChronoFighter/wiki)
+* [Characters](https://github.com/darinoke/ChronoFighter/wiki)
+* [Engine](https://github.com/darinoke/ChronoFighter/wiki)
+* [Animations](https://github.com/darinoke/ChronoFighter/wiki)
+* [Hitbox](https://github.com/darinoke/ChronoFighter/wiki)
